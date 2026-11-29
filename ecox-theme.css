@@ -79,3 +79,13 @@ html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
   background-size: 64px 64px;
 }
 :focus-visible { outline-color: var(--t-green-bright); }
+
+/* ---- bar alignment: keep every top item on one line, centred ---------- */
+.bar__links a { white-space: nowrap; border-top: 2px solid transparent; } /* balances the 2px underline so text sits on the bar's centre line */
+.bar__lang, .bar .btn { white-space: nowrap; }
+@media (min-width: 1181px) and (max-width: 1360px) {   /* wider logo + 9 links: tighten so nothing wraps before the menu button takes over */
+  .bar { gap: 18px; }
+  .bar__links { gap: 16px; }
+  .bar__links a { font-size: 0.9rem; }
+  .bar .btn { padding: 0 16px; }
+}
